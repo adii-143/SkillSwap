@@ -4,9 +4,11 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
 ![Tests](https://img.shields.io/badge/Vitest-10%20Passing-6E9F18?logo=vitest&logoColor=white)
+![Deployed](https://img.shields.io/badge/Vercel-Live-000000?logo=vercel&logoColor=white)
 
 > **Roll Number:** `2601030069`  
-> **Live Demo:** https://skill-swap-theta-rouge.vercel.app/
+> **Live Demo (Vercel):** https://skill-swap-theta-rouge.vercel.app/  
+> **Repository:** https://github.com/adii-143/SkillSwap
 
 **SkillSwap** is a responsive peer-to-peer skill exchange platform where students teach what they know, learn what they need, and pay each other in time credits instead of money. Every credit, booking, cancellation, and completion is tracked in a verifiable transaction ledger persisted in `localStorage`.
 
@@ -97,35 +99,24 @@ npm run build
 
 ---
 
-## Deploy on GitHub (GitHub Pages)
+## Deployment
 
-This repository includes a ready-to-use GitHub Actions workflow at `.github/workflows/deploy.yml` and relative asset configuration (`base: './'` in `vite.config.ts`).
+### Vercel (Live Production)
+The app is deployed publicly on Vercel with SPA routing configured in `vercel.json`:
+- **Live URL:** https://skill-swap-theta-rouge.vercel.app/
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
 
-### Step 1: Push Code to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: SkillSwap platform"
-git branch -M main
-git remote add origin https://github.com/adii-143/SkillSwap.git
-git push -u origin main
-```
-
-### Step 2: Enable GitHub Pages
-
-1. Open your repository on GitHub.
-2. Go to **Settings -> Pages**.
-3. Under **Build and deployment -> Source**, select **GitHub Actions**.
-4. The `Deploy SkillSwap to GitHub Pages` workflow will run `npm test` and `npm run build` automatically and publish your live public URL at:
-   https://adii-143.github.io/SkillSwap/
-
-*(Optional: You can also import the same GitHub repository into **Vercel** with Build Command `npm run build` and Output Directory `dist`.)*
+### GitHub Pages (Optional Mirror)
+This repository also includes a GitHub Actions workflow at `.github/workflows/deploy.yml` and relative asset configuration (`base: './'` in `vite.config.ts`). To mirror on GitHub Pages, open **Settings -> Pages -> Source: GitHub Actions** in the repository.
 
 ---
 
 ## Submission Note
 
-- **Completed Features:** All 5 core modules, all 5 booking blocks, 2-hour refund logic, mentor completion gating, single-rating enforcement, `localStorage` persistence, Reset Demo, CSV export, Recommended offers, Schedule View, Mentor Leaderboard, and Dark Mode.
+- **Live Link:** https://skill-swap-theta-rouge.vercel.app/
+- **Source Code:** https://github.com/adii-143/SkillSwap
+- **Completed Features:** All 5 core modules, all 5 booking blocks, 2-hour refund logic (`100%` >= 2h, `Math.floor(cost / 2)` < 2h), mentor completion gating, single-rating enforcement, `localStorage` persistence, Reset Demo, CSV export, Recommended offers, Schedule View, Mentor Leaderboard, and Dark Mode.
+- **Verification:** `npm test` (10/10 Vitest domain tests passing) and live browser smoke-tested on Vercel across booking, wallet ledger reconciliation, page refresh persistence, and Reset Demo.
 - **AI Tools Used:** Antigravity AI coding assistant.
 - **Known Limitations:** Uses browser `localStorage` for client-side persistence (no remote multi-device database), ideal for standalone evaluation without login.
