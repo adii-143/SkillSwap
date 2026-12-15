@@ -6,7 +6,7 @@
 ![Tests](https://img.shields.io/badge/Vitest-10%20Passing-6E9F18?logo=vitest&logoColor=white)
 
 > **Roll Number:** `2601030069`  
-> **Live Demo:** https://adii-143.github.io/SkillSwap/ *(available once GitHub Pages is enabled)*
+> **Live Demo:** https://skill-swap-theta-rouge.vercel.app/
 
 **SkillSwap** is a responsive peer-to-peer skill exchange platform where students teach what they know, learn what they need, and pay each other in time credits instead of money. Every credit, booking, cancellation, and completion is tracked in a verifiable transaction ledger persisted in `localStorage`.
 
