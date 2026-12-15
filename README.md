@@ -107,9 +107,6 @@ The app is deployed publicly on Vercel with SPA routing configured in `vercel.js
 - **Build Command:** `npm run build`
 - **Output Directory:** `dist`
 
-### GitHub Pages (Optional Mirror)
-This repository also includes a GitHub Actions workflow at `.github/workflows/deploy.yml` and relative asset configuration (`base: './'` in `vite.config.ts`). To mirror on GitHub Pages, open **Settings -> Pages -> Source: GitHub Actions** in the repository.
-
 ---
 
 ## Submission Note
